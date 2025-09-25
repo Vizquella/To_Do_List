@@ -1,3 +1,9 @@
+![contoh_tampilan1](assets/1.png)
+![contoh_tampilan2](assets/2.png)
+![contoh_tampilan3](assets/3.png)
+![contoh_tampilan4](assets/4.png)
+![contoh_tampilan5](assets/5.png)
+
 # todolist_bagus
 
 A new Flutter project.
